@@ -10,7 +10,7 @@ Package: `com.rhymerya.heritage`
 | 03 | Premium UI | Done |
 | 04 | Splash Screen | Done |
 | 05 | Authentication | Done |
-| 06 | Home Dashboard | Pending |
+| 06 | Home Dashboard | Done |
 | 07 | English Rhymes | Pending |
 | 08 | Tamil and Indian Rhymes | Pending |
 | 09 | Categories | Pending |
