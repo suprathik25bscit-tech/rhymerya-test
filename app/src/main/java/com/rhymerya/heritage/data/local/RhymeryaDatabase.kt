@@ -1,0 +1,32 @@
+package com.rhymerya.heritage.data.local
+
+import android.content.Context
+import androidx.room.Database
+import androidx.room.Room
+import androidx.room.RoomDatabase
+import com.rhymerya.heritage.data.local.dao.UserDao
+import com.rhymerya.heritage.data.local.entity.UserEntity
+
+@Database(
+    entities = [UserEntity::class],
+    version = 1,
+    exportSchema = false
+)
+abstract class RhymeryaDatabase : RoomDatabase() {
+    abstract fun userDao(): UserDao
+
+    companion object {
+        @Volatile
+        private var INSTANCE: RhymeryaDatabase? = null
+
+        fun getInstance(context: Context): RhymeryaDatabase {
+            return INSTANCE ?: synchronized(this) {
+                INSTANCE ?: Room.databaseBuilder(
+                    context.applicationContext,
+                    RhymeryaDatabase::class.java,
+                    "rhymerya_heritage.db"
+                ).fallbackToDestructiveMigration().build().also { INSTANCE = it }
+            }
+        }
+    }
+}

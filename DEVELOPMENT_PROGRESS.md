@@ -9,7 +9,7 @@ Package: `com.rhymerya.heritage`
 | 02 | SDK Configuration | Done (API 36 / Android 16; API 37 not yet in SDK repo) |
 | 03 | Premium UI | Done |
 | 04 | Splash Screen | Done |
-| 05 | Authentication | Pending |
+| 05 | Authentication | Done |
 | 06 | Home Dashboard | Pending |
 | 07 | English Rhymes | Pending |
 | 08 | Tamil and Indian Rhymes | Pending |
