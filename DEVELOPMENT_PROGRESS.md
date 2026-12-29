@@ -26,6 +26,6 @@ Package: `com.rhymerya.heritage`
 | 19 | Cultural Heritage | Done |
 | 20 | Reading Experience | Done |
 | 21 | Profile and Settings | Done |
-| 22 | Navigation and Database | Pending |
+| 22 | Navigation and Database | Done |
 | 23 | Testing and Fixes | Pending |
 | 24 | Final APK | Pending |
