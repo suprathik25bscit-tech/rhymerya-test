@@ -18,6 +18,8 @@ import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.Favorite
 import androidx.compose.material.icons.filled.FavoriteBorder
 import androidx.compose.material.icons.filled.FormatSize
+import androidx.compose.material.icons.filled.Fullscreen
+import androidx.compose.material.icons.filled.FullscreenExit
 import androidx.compose.material.icons.filled.Pause
 import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material.icons.filled.Stop
@@ -32,6 +34,7 @@ import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableFloatStateOf
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -59,6 +62,7 @@ fun RhymeDetailScreen(
     onRelatedClick: (Rhyme) -> Unit
 ) {
     var fontScale by remember { mutableFloatStateOf(initialFontScale) }
+    var isFullScreen by remember { mutableStateOf(false) }
     val relatedRhymes = remember(rhyme.id) {
         RhymeRepository.getByCategory(rhyme.category).filter { it.id != rhyme.id }
     }
@@ -73,6 +77,12 @@ fun RhymeDetailScreen(
                     }
                 },
                 actions = {
+                    IconButton(onClick = { isFullScreen = !isFullScreen }) {
+                        Icon(
+                            imageVector = if (isFullScreen) Icons.Default.FullscreenExit else Icons.Default.Fullscreen,
+                            contentDescription = if (isFullScreen) "Exit full screen" else "Full screen reading"
+                        )
+                    }
                     IconButton(onClick = { fontScale = if (fontScale >= 1.4f) 1f else fontScale + 0.2f }) {
                         Icon(Icons.Default.FormatSize, contentDescription = "Adjust font size")
                     }
