@@ -20,7 +20,7 @@ Package: `com.rhymerya.heritage`
 | 13 | Illustrations | Done |
 | 14 | Favorites | Done |
 | 15 | Offline Mode | Done |
-| 16 | Learning Mode | Pending |
+| 16 | Learning Mode | Done |
 | 17 | Quiz System | Pending |
 | 18 | Language Support | Pending |
 | 19 | Cultural Heritage | Pending |
