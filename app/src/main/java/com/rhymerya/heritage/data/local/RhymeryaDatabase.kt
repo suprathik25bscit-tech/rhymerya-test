@@ -4,16 +4,19 @@ import android.content.Context
 import androidx.room.Database
 import androidx.room.Room
 import androidx.room.RoomDatabase
+import com.rhymerya.heritage.data.local.dao.FavoriteDao
 import com.rhymerya.heritage.data.local.dao.UserDao
+import com.rhymerya.heritage.data.local.entity.FavoriteEntity
 import com.rhymerya.heritage.data.local.entity.UserEntity
 
 @Database(
-    entities = [UserEntity::class],
-    version = 1,
+    entities = [UserEntity::class, FavoriteEntity::class],
+    version = 2,
     exportSchema = false
 )
 abstract class RhymeryaDatabase : RoomDatabase() {
     abstract fun userDao(): UserDao
+    abstract fun favoriteDao(): FavoriteDao
 
     companion object {
         @Volatile

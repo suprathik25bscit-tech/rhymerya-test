@@ -11,6 +11,8 @@ import androidx.room.util.DBUtil;
 import androidx.room.util.TableInfo;
 import androidx.sqlite.db.SupportSQLiteDatabase;
 import androidx.sqlite.db.SupportSQLiteOpenHelper;
+import com.rhymerya.heritage.data.local.dao.FavoriteDao;
+import com.rhymerya.heritage.data.local.dao.FavoriteDao_Impl;
 import com.rhymerya.heritage.data.local.dao.UserDao;
 import com.rhymerya.heritage.data.local.dao.UserDao_Impl;
 import java.lang.Class;
@@ -31,21 +33,25 @@ import javax.annotation.processing.Generated;
 public final class RhymeryaDatabase_Impl extends RhymeryaDatabase {
   private volatile UserDao _userDao;
 
+  private volatile FavoriteDao _favoriteDao;
+
   @Override
   @NonNull
   protected SupportSQLiteOpenHelper createOpenHelper(@NonNull final DatabaseConfiguration config) {
-    final SupportSQLiteOpenHelper.Callback _openCallback = new RoomOpenHelper(config, new RoomOpenHelper.Delegate(1) {
+    final SupportSQLiteOpenHelper.Callback _openCallback = new RoomOpenHelper(config, new RoomOpenHelper.Delegate(2) {
       @Override
       public void createAllTables(@NonNull final SupportSQLiteDatabase db) {
         db.execSQL("CREATE TABLE IF NOT EXISTS `users` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `name` TEXT NOT NULL, `email` TEXT NOT NULL, `passwordHash` TEXT NOT NULL, `salt` TEXT NOT NULL, `createdAt` INTEGER NOT NULL)");
         db.execSQL("CREATE UNIQUE INDEX IF NOT EXISTS `index_users_email` ON `users` (`email`)");
+        db.execSQL("CREATE TABLE IF NOT EXISTS `favorites` (`userId` INTEGER NOT NULL, `rhymeId` TEXT NOT NULL, `addedAt` INTEGER NOT NULL, PRIMARY KEY(`userId`, `rhymeId`))");
         db.execSQL("CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)");
-        db.execSQL("INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, 'eabfce3391f3ab4bc0228b8241611d5f')");
+        db.execSQL("INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '5c4a6080be581f2363596386b288ef84')");
       }
 
       @Override
       public void dropAllTables(@NonNull final SupportSQLiteDatabase db) {
         db.execSQL("DROP TABLE IF EXISTS `users`");
+        db.execSQL("DROP TABLE IF EXISTS `favorites`");
         final List<? extends RoomDatabase.Callback> _callbacks = mCallbacks;
         if (_callbacks != null) {
           for (RoomDatabase.Callback _callback : _callbacks) {
@@ -106,9 +112,22 @@ public final class RhymeryaDatabase_Impl extends RhymeryaDatabase {
                   + " Expected:\n" + _infoUsers + "\n"
                   + " Found:\n" + _existingUsers);
         }
+        final HashMap<String, TableInfo.Column> _columnsFavorites = new HashMap<String, TableInfo.Column>(3);
+        _columnsFavorites.put("userId", new TableInfo.Column("userId", "INTEGER", true, 1, null, TableInfo.CREATED_FROM_ENTITY));
+        _columnsFavorites.put("rhymeId", new TableInfo.Column("rhymeId", "TEXT", true, 2, null, TableInfo.CREATED_FROM_ENTITY));
+        _columnsFavorites.put("addedAt", new TableInfo.Column("addedAt", "INTEGER", true, 0, null, TableInfo.CREATED_FROM_ENTITY));
+        final HashSet<TableInfo.ForeignKey> _foreignKeysFavorites = new HashSet<TableInfo.ForeignKey>(0);
+        final HashSet<TableInfo.Index> _indicesFavorites = new HashSet<TableInfo.Index>(0);
+        final TableInfo _infoFavorites = new TableInfo("favorites", _columnsFavorites, _foreignKeysFavorites, _indicesFavorites);
+        final TableInfo _existingFavorites = TableInfo.read(db, "favorites");
+        if (!_infoFavorites.equals(_existingFavorites)) {
+          return new RoomOpenHelper.ValidationResult(false, "favorites(com.rhymerya.heritage.data.local.entity.FavoriteEntity).\n"
+                  + " Expected:\n" + _infoFavorites + "\n"
+                  + " Found:\n" + _existingFavorites);
+        }
         return new RoomOpenHelper.ValidationResult(true, null);
       }
-    }, "eabfce3391f3ab4bc0228b8241611d5f", "668fb87d7cc1a662eda9e4ad9c546e50");
+    }, "5c4a6080be581f2363596386b288ef84", "1ae96e0d1d82363c541a6acd8e78b2c4");
     final SupportSQLiteOpenHelper.Configuration _sqliteConfig = SupportSQLiteOpenHelper.Configuration.builder(config.context).name(config.name).callback(_openCallback).build();
     final SupportSQLiteOpenHelper _helper = config.sqliteOpenHelperFactory.create(_sqliteConfig);
     return _helper;
@@ -119,7 +138,7 @@ public final class RhymeryaDatabase_Impl extends RhymeryaDatabase {
   protected InvalidationTracker createInvalidationTracker() {
     final HashMap<String, String> _shadowTablesMap = new HashMap<String, String>(0);
     final HashMap<String, Set<String>> _viewTables = new HashMap<String, Set<String>>(0);
-    return new InvalidationTracker(this, _shadowTablesMap, _viewTables, "users");
+    return new InvalidationTracker(this, _shadowTablesMap, _viewTables, "users","favorites");
   }
 
   @Override
@@ -129,6 +148,7 @@ public final class RhymeryaDatabase_Impl extends RhymeryaDatabase {
     try {
       super.beginTransaction();
       _db.execSQL("DELETE FROM `users`");
+      _db.execSQL("DELETE FROM `favorites`");
       super.setTransactionSuccessful();
     } finally {
       super.endTransaction();
@@ -144,6 +164,7 @@ public final class RhymeryaDatabase_Impl extends RhymeryaDatabase {
   protected Map<Class<?>, List<Class<?>>> getRequiredTypeConverters() {
     final HashMap<Class<?>, List<Class<?>>> _typeConvertersMap = new HashMap<Class<?>, List<Class<?>>>();
     _typeConvertersMap.put(UserDao.class, UserDao_Impl.getRequiredConverters());
+    _typeConvertersMap.put(FavoriteDao.class, FavoriteDao_Impl.getRequiredConverters());
     return _typeConvertersMap;
   }
 
@@ -172,6 +193,20 @@ public final class RhymeryaDatabase_Impl extends RhymeryaDatabase {
           _userDao = new UserDao_Impl(this);
         }
         return _userDao;
+      }
+    }
+  }
+
+  @Override
+  public FavoriteDao favoriteDao() {
+    if (_favoriteDao != null) {
+      return _favoriteDao;
+    } else {
+      synchronized(this) {
+        if(_favoriteDao == null) {
+          _favoriteDao = new FavoriteDao_Impl(this);
+        }
+        return _favoriteDao;
       }
     }
   }

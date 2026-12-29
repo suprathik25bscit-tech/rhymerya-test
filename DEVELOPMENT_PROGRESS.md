@@ -18,7 +18,7 @@ Package: `com.rhymerya.heritage`
 | 11 | Search System | Done |
 | 12 | Audio Player | Done |
 | 13 | Illustrations | Done |
-| 14 | Favorites | Pending |
+| 14 | Favorites | Done |
 | 15 | Offline Mode | Pending |
 | 16 | Learning Mode | Pending |
 | 17 | Quiz System | Pending |
