@@ -14,7 +14,7 @@ Package: `com.rhymerya.heritage`
 | 07 | English Rhymes | Done |
 | 08 | Tamil and Indian Rhymes | Done |
 | 09 | Categories | Done |
-| 10 | Rhyme Details | Pending |
+| 10 | Rhyme Details | Done |
 | 11 | Search System | Pending |
 | 12 | Audio Player | Pending |
 | 13 | Illustrations | Pending |
