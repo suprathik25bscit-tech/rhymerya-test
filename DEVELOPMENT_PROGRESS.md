@@ -27,5 +27,5 @@ Package: `com.rhymerya.heritage`
 | 20 | Reading Experience | Done |
 | 21 | Profile and Settings | Done |
 | 22 | Navigation and Database | Done |
-| 23 | Testing and Fixes | Pending |
+| 23 | Testing and Fixes | Done |
 | 24 | Final APK | Pending |
