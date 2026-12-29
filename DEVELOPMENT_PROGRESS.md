@@ -13,7 +13,7 @@ Package: `com.rhymerya.heritage`
 | 06 | Home Dashboard | Done |
 | 07 | English Rhymes | Done |
 | 08 | Tamil and Indian Rhymes | Done |
-| 09 | Categories | Pending |
+| 09 | Categories | Done |
 | 10 | Rhyme Details | Pending |
 | 11 | Search System | Pending |
 | 12 | Audio Player | Pending |
