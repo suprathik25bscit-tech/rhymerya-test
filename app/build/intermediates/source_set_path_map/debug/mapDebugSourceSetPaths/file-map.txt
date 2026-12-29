@@ -1,0 +1,64 @@
+com.rhymerya.heritage.app-foundation-layout-release-0 C:\Users\supra\.gradle\caches\8.11.1\transforms\004a8659d0af88346d330ca1eb0b7e6b\transformed\foundation-layout-release\res
+com.rhymerya.heritage.app-material-release-1 C:\Users\supra\.gradle\caches\8.11.1\transforms\0143bb67efd36a460bac26343491f0d7\transformed\material-release\res
+com.rhymerya.heritage.app-datastore-preferences-release-2 C:\Users\supra\.gradle\caches\8.11.1\transforms\0e77b725f857d698766af8adbf7e0794\transformed\datastore-preferences-release\res
+com.rhymerya.heritage.app-lifecycle-runtime-release-3 C:\Users\supra\.gradle\caches\8.11.1\transforms\1039587e5c053b52d24441db2b38a613\transformed\lifecycle-runtime-release\res
+com.rhymerya.heritage.app-material-icons-core-release-4 C:\Users\supra\.gradle\caches\8.11.1\transforms\19d0600c75166d68f23be5951c6983aa\transformed\material-icons-core-release\res
+com.rhymerya.heritage.app-navigation-runtime-ktx-2.8.5-5 C:\Users\supra\.gradle\caches\8.11.1\transforms\1c6687aae6d5ff8af63d718d09c2aa97\transformed\navigation-runtime-ktx-2.8.5\res
+com.rhymerya.heritage.app-lifecycle-viewmodel-release-6 C:\Users\supra\.gradle\caches\8.11.1\transforms\1df036afa888a8ebebc51c417a5daab2\transformed\lifecycle-viewmodel-release\res
+com.rhymerya.heritage.app-animation-release-7 C:\Users\supra\.gradle\caches\8.11.1\transforms\26637363429256e0317b28bc7ce1fadd\transformed\animation-release\res
+com.rhymerya.heritage.app-ui-unit-release-8 C:\Users\supra\.gradle\caches\8.11.1\transforms\2aca4464c66c3812de18d2fb49a4697e\transformed\ui-unit-release\res
+com.rhymerya.heritage.app-datastore-release-9 C:\Users\supra\.gradle\caches\8.11.1\transforms\2fcabbae96deddddf9b8c9c224573218\transformed\datastore-release\res
+com.rhymerya.heritage.app-ui-release-10 C:\Users\supra\.gradle\caches\8.11.1\transforms\34b24383249678fe239b9927236b7edc\transformed\ui-release\res
+com.rhymerya.heritage.app-customview-poolingcontainer-1.0.0-11 C:\Users\supra\.gradle\caches\8.11.1\transforms\3560845479f2b023b8ce9e6a80c69011\transformed\customview-poolingcontainer-1.0.0\res
+com.rhymerya.heritage.app-lifecycle-runtime-ktx-release-12 C:\Users\supra\.gradle\caches\8.11.1\transforms\35e6a54c69f508ed898099dde3cde56c\transformed\lifecycle-runtime-ktx-release\res
+com.rhymerya.heritage.app-lifecycle-runtime-compose-release-13 C:\Users\supra\.gradle\caches\8.11.1\transforms\36c5c85286b665db71d405cadc4d9830\transformed\lifecycle-runtime-compose-release\res
+com.rhymerya.heritage.app-ui-geometry-release-14 C:\Users\supra\.gradle\caches\8.11.1\transforms\3fc19cc9033b2568e1d82017d99f84f7\transformed\ui-geometry-release\res
+com.rhymerya.heritage.app-material3-release-15 C:\Users\supra\.gradle\caches\8.11.1\transforms\3fe101e04e73e883131d2e89af5e19b7\transformed\material3-release\res
+com.rhymerya.heritage.app-profileinstaller-1.3.1-16 C:\Users\supra\.gradle\caches\8.11.1\transforms\476a3a6b02b52f68f6db13f7a23e5afe\transformed\profileinstaller-1.3.1\res
+com.rhymerya.heritage.app-lifecycle-livedata-core-2.8.7-17 C:\Users\supra\.gradle\caches\8.11.1\transforms\5066e74d5eb39f40411db3d4bca5644b\transformed\lifecycle-livedata-core-2.8.7\res
+com.rhymerya.heritage.app-navigation-compose-2.8.5-18 C:\Users\supra\.gradle\caches\8.11.1\transforms\527a057cc4005b52818f5cc1725c6e97\transformed\navigation-compose-2.8.5\res
+com.rhymerya.heritage.app-runtime-saveable-release-19 C:\Users\supra\.gradle\caches\8.11.1\transforms\58af8656b82444502aad0c8b598eddaf\transformed\runtime-saveable-release\res
+com.rhymerya.heritage.app-core-runtime-2.2.0-20 C:\Users\supra\.gradle\caches\8.11.1\transforms\595b9a48efdd576ef8f08bd38c990345\transformed\core-runtime-2.2.0\res
+com.rhymerya.heritage.app-lifecycle-viewmodel-compose-release-21 C:\Users\supra\.gradle\caches\8.11.1\transforms\600360aef8c7fc0a0c23ef45d34a1c3d\transformed\lifecycle-viewmodel-compose-release\res
+com.rhymerya.heritage.app-core-1.15.0-22 C:\Users\supra\.gradle\caches\8.11.1\transforms\643090412396b0efcaf65465dd43a40f\transformed\core-1.15.0\res
+com.rhymerya.heritage.app-navigation-common-ktx-2.8.5-23 C:\Users\supra\.gradle\caches\8.11.1\transforms\7184db305c3b419bf2fe0ac3aaa6d895\transformed\navigation-common-ktx-2.8.5\res
+com.rhymerya.heritage.app-activity-compose-1.9.3-24 C:\Users\supra\.gradle\caches\8.11.1\transforms\71f29f8bf220a686f362b042c536cf0c\transformed\activity-compose-1.9.3\res
+com.rhymerya.heritage.app-foundation-release-25 C:\Users\supra\.gradle\caches\8.11.1\transforms\73b8bb782edc40af70fe0c977c57f4eb\transformed\foundation-release\res
+com.rhymerya.heritage.app-sqlite-2.4.0-26 C:\Users\supra\.gradle\caches\8.11.1\transforms\74dff8ed0bd0b85b95a0932a695ecb9e\transformed\sqlite-2.4.0\res
+com.rhymerya.heritage.app-savedstate-ktx-1.2.1-27 C:\Users\supra\.gradle\caches\8.11.1\transforms\7ecf13fc93a671a3f2fc1feef054f6d7\transformed\savedstate-ktx-1.2.1\res
+com.rhymerya.heritage.app-annotation-experimental-1.4.1-28 C:\Users\supra\.gradle\caches\8.11.1\transforms\803b794dbe89f39c408b496bf8018321\transformed\annotation-experimental-1.4.1\res
+com.rhymerya.heritage.app-navigation-common-2.8.5-29 C:\Users\supra\.gradle\caches\8.11.1\transforms\83b1fd73c672660f101f572bbe831ff5\transformed\navigation-common-2.8.5\res
+com.rhymerya.heritage.app-sqlite-framework-2.4.0-30 C:\Users\supra\.gradle\caches\8.11.1\transforms\887220940d2a1b2473004e2942fe4e98\transformed\sqlite-framework-2.4.0\res
+com.rhymerya.heritage.app-lifecycle-viewmodel-savedstate-2.8.7-31 C:\Users\supra\.gradle\caches\8.11.1\transforms\8a862ba516cf9e0923d51bacdd7871d5\transformed\lifecycle-viewmodel-savedstate-2.8.7\res
+com.rhymerya.heritage.app-ui-tooling-data-release-32 C:\Users\supra\.gradle\caches\8.11.1\transforms\8aa78fcdc4996ae911a70883ca0f7720\transformed\ui-tooling-data-release\res
+com.rhymerya.heritage.app-ui-graphics-release-33 C:\Users\supra\.gradle\caches\8.11.1\transforms\92c7726c5713d1cd6e386e3aa89ae1e2\transformed\ui-graphics-release\res
+com.rhymerya.heritage.app-activity-1.9.3-34 C:\Users\supra\.gradle\caches\8.11.1\transforms\92c827af1074ab61c959c9c35376498f\transformed\activity-1.9.3\res
+com.rhymerya.heritage.app-datastore-core-release-35 C:\Users\supra\.gradle\caches\8.11.1\transforms\99ba981534c0986f6ee109f3dc1ca4a5\transformed\datastore-core-release\res
+com.rhymerya.heritage.app-room-runtime-2.6.1-36 C:\Users\supra\.gradle\caches\8.11.1\transforms\9c3013050a320ed231f702ff2ff18d9c\transformed\room-runtime-2.6.1\res
+com.rhymerya.heritage.app-ui-text-release-37 C:\Users\supra\.gradle\caches\8.11.1\transforms\9e0d1b249c970d8be0181dcde3864d31\transformed\ui-text-release\res
+com.rhymerya.heritage.app-runtime-release-38 C:\Users\supra\.gradle\caches\8.11.1\transforms\9f203498faa73401d70222c607a3e1cd\transformed\runtime-release\res
+com.rhymerya.heritage.app-emoji2-1.3.0-39 C:\Users\supra\.gradle\caches\8.11.1\transforms\a00b6df4944a782840dd7cab4829cfa4\transformed\emoji2-1.3.0\res
+com.rhymerya.heritage.app-lifecycle-process-2.8.7-40 C:\Users\supra\.gradle\caches\8.11.1\transforms\a3151ba7dbf9a301b70086d4141b15d2\transformed\lifecycle-process-2.8.7\res
+com.rhymerya.heritage.app-navigation-runtime-2.8.5-41 C:\Users\supra\.gradle\caches\8.11.1\transforms\a647bbe8296d2c06417ed820064217b8\transformed\navigation-runtime-2.8.5\res
+com.rhymerya.heritage.app-lifecycle-viewmodel-ktx-2.8.7-42 C:\Users\supra\.gradle\caches\8.11.1\transforms\a921f6131e42da05ce872660f71c097e\transformed\lifecycle-viewmodel-ktx-2.8.7\res
+com.rhymerya.heritage.app-ui-test-manifest-1.7.6-43 C:\Users\supra\.gradle\caches\8.11.1\transforms\acec8444899c2dfbf4c95778f152be42\transformed\ui-test-manifest-1.7.6\res
+com.rhymerya.heritage.app-material-ripple-release-44 C:\Users\supra\.gradle\caches\8.11.1\transforms\aecd71f813b6a3f8c1103f2bd043be83\transformed\material-ripple-release\res
+com.rhymerya.heritage.app-core-ktx-1.15.0-45 C:\Users\supra\.gradle\caches\8.11.1\transforms\b382021ba327fd00c5360c084ca1c5df\transformed\core-ktx-1.15.0\res
+com.rhymerya.heritage.app-ui-util-release-46 C:\Users\supra\.gradle\caches\8.11.1\transforms\b86f13746bedfa82c38d5ec2d1c44e1a\transformed\ui-util-release\res
+com.rhymerya.heritage.app-room-ktx-2.6.1-47 C:\Users\supra\.gradle\caches\8.11.1\transforms\bd9c5a6f8b6deadf18944948f7040d0d\transformed\room-ktx-2.6.1\res
+com.rhymerya.heritage.app-graphics-path-1.0.1-48 C:\Users\supra\.gradle\caches\8.11.1\transforms\c556b7d6870c443fe9a021c3f4636769\transformed\graphics-path-1.0.1\res
+com.rhymerya.heritage.app-animation-core-release-49 C:\Users\supra\.gradle\caches\8.11.1\transforms\cb59c0c5b73968d0ca313af79f64ce34\transformed\animation-core-release\res
+com.rhymerya.heritage.app-startup-runtime-1.1.1-50 C:\Users\supra\.gradle\caches\8.11.1\transforms\cec72a27db28170e297ff849dc6c2962\transformed\startup-runtime-1.1.1\res
+com.rhymerya.heritage.app-savedstate-1.2.1-51 C:\Users\supra\.gradle\caches\8.11.1\transforms\ceef1fac249dc25728f5040d3c6f79bb\transformed\savedstate-1.2.1\res
+com.rhymerya.heritage.app-activity-ktx-1.9.3-52 C:\Users\supra\.gradle\caches\8.11.1\transforms\d0f39685c0ac759736d8d53e76f9d078\transformed\activity-ktx-1.9.3\res
+com.rhymerya.heritage.app-tracing-1.2.0-53 C:\Users\supra\.gradle\caches\8.11.1\transforms\e146cee9da639e2144db1c0aaa65519f\transformed\tracing-1.2.0\res
+com.rhymerya.heritage.app-material-icons-extended-release-54 C:\Users\supra\.gradle\caches\8.11.1\transforms\e63d9d61949aefae7c75780ec32b6cd9\transformed\material-icons-extended-release\res
+com.rhymerya.heritage.app-ui-tooling-release-55 C:\Users\supra\.gradle\caches\8.11.1\transforms\f186a5ef21c6dfe36b5beff6841f710a\transformed\ui-tooling-release\res
+com.rhymerya.heritage.app-ui-tooling-preview-release-56 C:\Users\supra\.gradle\caches\8.11.1\transforms\f83c75f4ee6021eca737ef425c670142\transformed\ui-tooling-preview-release\res
+com.rhymerya.heritage.app-pngs-57 C:\mobile app\app\build\generated\res\pngs\debug
+com.rhymerya.heritage.app-resValues-58 C:\mobile app\app\build\generated\res\resValues\debug
+com.rhymerya.heritage.app-packageDebugResources-59 C:\mobile app\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.rhymerya.heritage.app-packageDebugResources-60 C:\mobile app\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.rhymerya.heritage.app-debug-61 C:\mobile app\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.rhymerya.heritage.app-debug-62 C:\mobile app\app\src\debug\res
+com.rhymerya.heritage.app-main-63 C:\mobile app\app\src\main\res
