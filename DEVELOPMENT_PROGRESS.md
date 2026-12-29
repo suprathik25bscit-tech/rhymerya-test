@@ -7,7 +7,7 @@ Package: `com.rhymerya.heritage`
 |---|---|---|
 | 01 | Project Setup | Done |
 | 02 | SDK Configuration | Done (API 36 / Android 16; API 37 not yet in SDK repo) |
-| 03 | Premium UI | Pending |
+| 03 | Premium UI | Done |
 | 04 | Splash Screen | Pending |
 | 05 | Authentication | Pending |
 | 06 | Home Dashboard | Pending |
