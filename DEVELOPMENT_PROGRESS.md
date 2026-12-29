@@ -21,7 +21,7 @@ Package: `com.rhymerya.heritage`
 | 14 | Favorites | Done |
 | 15 | Offline Mode | Done |
 | 16 | Learning Mode | Done |
-| 17 | Quiz System | Pending |
+| 17 | Quiz System | Done |
 | 18 | Language Support | Pending |
 | 19 | Cultural Heritage | Pending |
 | 20 | Reading Experience | Pending |
