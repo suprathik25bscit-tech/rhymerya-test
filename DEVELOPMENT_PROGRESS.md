@@ -19,7 +19,7 @@ Package: `com.rhymerya.heritage`
 | 12 | Audio Player | Done |
 | 13 | Illustrations | Done |
 | 14 | Favorites | Done |
-| 15 | Offline Mode | Pending |
+| 15 | Offline Mode | Done |
 | 16 | Learning Mode | Pending |
 | 17 | Quiz System | Pending |
 | 18 | Language Support | Pending |
