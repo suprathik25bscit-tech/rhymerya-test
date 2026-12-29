@@ -11,7 +11,7 @@ Package: `com.rhymerya.heritage`
 | 04 | Splash Screen | Done |
 | 05 | Authentication | Done |
 | 06 | Home Dashboard | Done |
-| 07 | English Rhymes | Pending |
+| 07 | English Rhymes | Done |
 | 08 | Tamil and Indian Rhymes | Pending |
 | 09 | Categories | Pending |
 | 10 | Rhyme Details | Pending |
