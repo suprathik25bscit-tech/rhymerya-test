@@ -6,7 +6,7 @@
 
     <uses-sdk
         android:minSdkVersion="26"
-        android:targetSdkVersion="35" />
+        android:targetSdkVersion="36" />
 
     <permission
         android:name="com.rhymerya.heritage.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
