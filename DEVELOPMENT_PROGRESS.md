@@ -23,7 +23,7 @@ Package: `com.rhymerya.heritage`
 | 16 | Learning Mode | Done |
 | 17 | Quiz System | Done |
 | 18 | Language Support | Done |
-| 19 | Cultural Heritage | Pending |
+| 19 | Cultural Heritage | Done |
 | 20 | Reading Experience | Pending |
 | 21 | Profile and Settings | Pending |
 | 22 | Navigation and Database | Pending |
