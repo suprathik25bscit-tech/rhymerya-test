@@ -16,7 +16,7 @@ Package: `com.rhymerya.heritage`
 | 09 | Categories | Done |
 | 10 | Rhyme Details | Done |
 | 11 | Search System | Done |
-| 12 | Audio Player | Pending |
+| 12 | Audio Player | Done |
 | 13 | Illustrations | Pending |
 | 14 | Favorites | Pending |
 | 15 | Offline Mode | Pending |
