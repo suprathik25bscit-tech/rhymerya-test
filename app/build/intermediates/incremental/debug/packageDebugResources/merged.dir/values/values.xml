@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <color name="ic_launcher_background">#6A1B9A</color>
     <string name="app_name">Rhymerya – Culture &amp; Heritage</string>
     <style name="Theme.Rhymerya" parent="android:Theme.Material.Light.NoActionBar"/>
 </resources>
