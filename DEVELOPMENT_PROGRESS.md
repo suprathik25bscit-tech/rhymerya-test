@@ -12,7 +12,7 @@ Package: `com.rhymerya.heritage`
 | 05 | Authentication | Done |
 | 06 | Home Dashboard | Done |
 | 07 | English Rhymes | Done |
-| 08 | Tamil and Indian Rhymes | Pending |
+| 08 | Tamil and Indian Rhymes | Done |
 | 09 | Categories | Pending |
 | 10 | Rhyme Details | Pending |
 | 11 | Search System | Pending |
