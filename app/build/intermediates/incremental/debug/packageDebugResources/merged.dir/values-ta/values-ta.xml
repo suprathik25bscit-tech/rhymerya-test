@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ரைமரியா – கலாச்சாரம் மற்றும் பாரம்பரியம்</string>
+    <string name="favorites">பிடித்தவை</string>
+    <string name="language_english">English</string>
+    <string name="language_tamil">தமிழ் (Tamil)</string>
+    <string name="nav_categories">வகைகள்</string>
+    <string name="nav_heritage">பாரம்பரியம்</string>
+    <string name="nav_home">முகப்பு</string>
+    <string name="nav_learn">கற்றல்</string>
+    <string name="nav_profile">சுயவிவரம்</string>
+    <string name="search_hint">தமிழ் மற்றும் ஆங்கிலப் பாடல்களைத் தேடுங்கள்…</string>
+    <string name="sign_in">உள்நுழைய</string>
+    <string name="sign_out">வெளியேறு</string>
+    <string name="sign_up">கணக்கு உருவாக்கு</string>
+</resources>

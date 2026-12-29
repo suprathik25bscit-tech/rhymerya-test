@@ -22,7 +22,7 @@ Package: `com.rhymerya.heritage`
 | 15 | Offline Mode | Done |
 | 16 | Learning Mode | Done |
 | 17 | Quiz System | Done |
-| 18 | Language Support | Pending |
+| 18 | Language Support | Done |
 | 19 | Cultural Heritage | Pending |
 | 20 | Reading Experience | Pending |
 | 21 | Profile and Settings | Pending |

@@ -5,4 +5,16 @@ drawable ic_launcher_foreground
 mipmap ic_launcher
 mipmap ic_launcher_round
 string app_name
+string favorites
+string language_english
+string language_tamil
+string nav_categories
+string nav_heritage
+string nav_home
+string nav_learn
+string nav_profile
+string search_hint
+string sign_in
+string sign_out
+string sign_up
 style Theme.Rhymerya
